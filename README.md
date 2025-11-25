@@ -14,6 +14,6 @@ Users have to create an account to use the application. The user’s information
 
 
 ## Credits
-- Lakshya Koli
-- Sana Perween
+- Lakshya Koli - 24SCSE1011051
+- Sana Perween - 24SCSE1010348
 
